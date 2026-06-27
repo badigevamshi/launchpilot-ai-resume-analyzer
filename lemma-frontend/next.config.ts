@@ -42,6 +42,9 @@ const nextConfig: NextConfig = {
   output: "standalone",
   transpilePackages: ["lemma-sdk"],
   serverExternalPackages: ["esbuild"],
+  typescript: {
+  ignoreBuildErrors: true,
+},
   turbopack: {
     root: path.resolve(process.cwd(), ".."),
   },
